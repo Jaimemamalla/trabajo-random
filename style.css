@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #8FA7E9;
+}
+
+@font-face {
+    font-family: "Kuillo";
+    src: url("fuentes/KuilloChunk.OTF") format("truetype");
+}
+
+@font-face {
+    font-family: "helvetica";
+    src: url("fuentes/HelveticaNeueRoman.otf") format("truetype");
+}
+
+@font-face {
+    font-family: "helveticalight";
+    src: url("fuentes/HelveticaNeueLight.otf") format("truetype");
+}
+
+h1, h2, h3 {
+    color: #CD6C97;
+    font-family: "Kuillo";
+    font-size: 24px;
+    font-weight: normal;
+}
+
+
+/* HOME */
+.main-wrapper {
+    background-color: #99CFBA;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    overflow: hidden;
+}
+
+.estrella {
+    position: absolute;
+    z-index: 2;
+    width: 700px;
+    max-width: 80%;
+    height: auto;
+    top: 10%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.logo {
+    z-index: 2;
+    width: 1000px; 
+    max-width: 90%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: block; 
+    text-align: center; 
+    margin-top: 40px; 
+    position: relative; 
+    z-index: 2; 
+}
+
+.container a {
+    text-decoration: none;
+    display: inline-flex; 
+    justify-content: center;
+    gap: 20px;
+    color: #CD6C97;       
+    font-family: "Kuillo"; 
+    transition: all 0.3s ease; 
+}
+
+.container a:hover {
+    color: #F8F7C6; 
+}
+
+.container h2 {
+    margin: 0 40px;
+}
+
+
+/* ABOUT ME */
+.about-me {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    position: relative;
+    text-align: center;
+}
+
+.estrella-fondo {
+    position: absolute;
+    top: 20px;
+    left: 5%;
+    width: 300px;
+    z-index: 0;
+    opacity: 0.8;
+}
+
+.texto-descripcion {
+    color: #000000;
+    font-family: "helvetica";
+    font-size: 24px;
+    line-height: 1.5;
+    margin-bottom: 50px;
+    z-index: 2;
+}
+
+/* PROGRAMAS */
+.caja-programas {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 40px; 
+}
+
+.carpeta-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    object-fit: contain; 
+}
+
+.container-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px; 
+}
+
+.container-grid img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.container-grid img:hover {
+    transform: scale(1.1);
+}
+
+.about-me h3 {
+    color: #000000;
+    font-family: "helveticalight";
+    font-size: 43px;
+    margin-top: 20px;
+    z-index: 2;
+}
+
+
+/* MENU */
+div.menu {
+    background-color: #CD6C97;
+}
+
+
+/* MEDIA QUERIES */
+
+/* Tablets y pantallas medianas 768px */
+@media (max-width: 768px) {
+    /* Home */
+    .container h2 {
+        margin: 0 20px;
+        font-size: 20px;
+    }
+
+    /* About Me */
+    .about-me {
+        padding: 60px 20px;
+    }
+    
+    .texto-descripcion {
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    .estrella-fondo {
+        width: 200px;
+        left: -10%;
+        opacity: 0.5;
+    }
+
+    .caja-programas {
+        padding: 50px 20px;
+    }
+
+    .container-grid {
+        gap: 20px;
+    }
+
+    .container-grid img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .about-me h3 {
+        font-size: 32px;
+    }
+}
+
+/* Móviles 480px */
+@media (max-width: 480px) {
+    /* Home */
+    .container a {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* About Me */
+    .about-me {
+        padding: 40px 15px;
+    }
+    
+    .texto-descripcion {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .estrella-fondo {
+        width: 150px;
+    }
+
+    .caja-programas {
+        padding: 40px 15px; 
+    }
+
+    .container-grid {
+        gap: 15px;
+    }
+
+    .container-grid img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .about-me h3 {
+        font-size: 26px;
+    }
+}
